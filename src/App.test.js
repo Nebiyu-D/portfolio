@@ -1,8 +1,17 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders hero, featured projects, and direct View CV PDF link', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+
+  expect(
+    screen.getByRole('heading', { name: /Hi, I’m Nebiyu/i })
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole('heading', { name: /Some of My Recent Work/i })
+  ).toBeInTheDocument();
+
+  const viewCvLink = screen.getByRole('link', { name: /View CV/i });
+  expect(viewCvLink).toHaveAttribute('href', '/Nebiyu%20D%20CV.pdf');
+  expect(viewCvLink).toHaveAttribute('target', '_blank');
 });
