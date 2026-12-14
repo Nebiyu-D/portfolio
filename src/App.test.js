@@ -1,11 +1,16 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders hero, featured projects, and direct View CV PDF link', () => {
+test('renders hero, about section, featured projects, and direct View CV PDF link', () => {
   render(<App />);
 
   expect(
     screen.getByRole('heading', { name: /Hi, I’m Nebiyu/i })
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole('heading', {
+      name: /I’m passionate about creating digital solutions/i,
+    })
   ).toBeInTheDocument();
   expect(
     screen.getByRole('heading', { name: /Some of My Recent Work/i })
