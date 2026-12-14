@@ -8,7 +8,7 @@ const NAV_ITEMS = [
   { id: 'about', label: 'About', href: '#about' },
   { id: 'skills', label: 'Skills', href: '#skills' },
   { id: 'projects', label: 'Projects', href: '#projects' },
-  { id: 'blog', label: 'Blog', href: '#blog' },
+  { id: 'certificates', label: 'Certificates', href: '#certificates' },
   { id: 'contact', label: 'Contact', href: '#contact' },
 ];
 
