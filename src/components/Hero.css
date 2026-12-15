@@ -13,17 +13,13 @@
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(
-      circle at 72% 45%,
+    radial-gradient(circle at 72% 45%,
       rgba(118, 86, 255, 0.17) 0%,
       rgba(74, 47, 194, 0.08) 32%,
-      transparent 65%
-    ),
-    radial-gradient(
-      circle at 18% 20%,
+      transparent 65%),
+    radial-gradient(circle at 18% 20%,
       rgba(99, 69, 240, 0.08) 0%,
-      transparent 48%
-    );
+      transparent 48%);
 }
 
 .hero-container {
@@ -172,10 +168,8 @@
   inset-inline-end: 4%;
   inline-size: 5.5rem;
   block-size: 5.5rem;
-  background-image: radial-gradient(
-    rgba(203, 213, 225, 0.28) 1.6px,
-    transparent 1.6px
-  );
+  background-image: radial-gradient(rgba(203, 213, 225, 0.28) 1.6px,
+      transparent 1.6px);
   background-size: 14px 14px;
   pointer-events: none;
 }
@@ -217,16 +211,12 @@
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(
-      circle at 50% 42%,
+    radial-gradient(circle at 50% 42%,
       transparent 56%,
-      rgba(15, 13, 36, 0.42) 100%
-    ),
-    linear-gradient(
-      to top,
+      rgba(15, 13, 36, 0.42) 100%),
+    linear-gradient(to top,
       rgba(11, 10, 28, 0.55) 0%,
-      transparent 34%
-    );
+      transparent 34%);
 }
 
 .hero-arrow-doodle {
@@ -344,6 +334,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .hero-cta-primary,
   .tech-item {
     transition: none;

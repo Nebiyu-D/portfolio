@@ -134,7 +134,7 @@ export default function Certificates() {
                   )}
                   <a
                     href={cert.imageUrl}
-                    target="_blank"
+
                     rel="noopener noreferrer"
                     className="cert-view-link"
                   >
