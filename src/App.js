@@ -4,6 +4,7 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Certificates from './components/Certificates';
+import Footer from './components/Footer';
 import './App.css';
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
         <Projects />
         <Certificates />
       </main>
+      <Footer />
     </div>
   );
 }

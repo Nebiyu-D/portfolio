@@ -111,6 +111,8 @@
 
 .nav-link:hover {
   color: var(--text-primary);
+  font-size: 1rem;
+
 }
 
 .nav-link[aria-current='page'] {
@@ -140,7 +142,7 @@
   padding: 0.62rem 1.25rem;
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 0.55rem;
-  background: linear-gradient(135deg, #7f60ff 0%, #6345f0 100%);
+  background: linear-gradient(135deg, #ff9808ec 0%, #ff9808 100%);
   color: #ffffff;
   font: inherit;
   font-size: 0.92rem;
@@ -148,14 +150,14 @@
   letter-spacing: 0.01em;
   text-decoration: none;
   cursor: pointer;
-  box-shadow: 0 8px 24px rgba(114, 86, 255, 0.34);
+  box-shadow: 0 8px 24px rgba(253, 159, 96, 0.425);
   transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
 }
 
 .view-cv-btn:hover {
   transform: translateY(-1px);
   filter: brightness(1.07);
-  box-shadow: 0 12px 28px rgba(124, 92, 255, 0.45);
+  box-shadow: 0 12px 28px rgba(255, 132, 50, 0.493);
 }
 
 .view-cv-btn:active {

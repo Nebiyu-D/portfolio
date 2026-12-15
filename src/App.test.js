@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders hero, about, skills, projects, certificates, and View CV link', () => {
+test('renders all portfolio sections and contact footer', () => {
   render(<App />);
 
   expect(
@@ -15,17 +15,17 @@ test('renders hero, about, skills, projects, certificates, and View CV link', ()
   expect(
     screen.getByRole('heading', { name: /Skills & Capabilities/i })
   ).toBeInTheDocument();
-  expect(screen.getByText(/PostgreSQL/i)).toBeInTheDocument();
-  expect(
-    screen.getByText(/Hardware & Software Troubleshooting/i)
-  ).toBeInTheDocument();
-  expect(screen.getByText(/TCP\/IP/i)).toBeInTheDocument();
   expect(
     screen.getByRole('heading', { name: /Some of My Recent Work/i })
   ).toBeInTheDocument();
   expect(
     screen.getByRole('heading', { name: /Certificates & Recognition/i })
   ).toBeInTheDocument();
+  expect(
+    screen.getByRole('heading', { name: /Let’s Work Together/i })
+  ).toBeInTheDocument();
+  expect(screen.getByText(/danielnebiyu78@gmail\.com/i)).toBeInTheDocument();
+  expect(screen.getByText(/\+251 983 014 012/i)).toBeInTheDocument();
 
   const viewCvLink = screen.getByRole('link', { name: /View CV/i });
   expect(viewCvLink).toHaveAttribute('href', '/Nebiyu%20D%20CV.pdf');

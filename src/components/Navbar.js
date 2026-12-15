@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import './Navbar.css';
 
-const CV_PATH = encodeURI(`${process.env.PUBLIC_URL || ''}/Nebiyu D CV.pdf`);
+const CV_PATH = 'https://drive.google.com/file/d/1iF0_6bVSQUaxYYKggAGVGVqBJAceOPgb/view?usp=sharing';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Home', href: '#home' },
